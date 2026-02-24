@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shop ZOVA's curated collection of luxury skincare & haircare — targeted formulations for every skin & hair type.">
+    <title>Shop — ZOVA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css">
+</head>
+
+<body>
+
+    <!-- Loading -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">ZOVA</div>
+        <div class="loading-bar"></div>
+    </div>
+
+    <!-- Particles -->
+    <div class="particles-container" id="particles"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">ZOVA</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li>
+                    <a href="#" class="nav-cart" id="navCart">
+                        <i class="lucide-shopping-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Shop Hero -->
+    <section class="shop-hero">
+        <div class="container fade-in">
+            <h1>Our Collection</h1>
+            <p>Luxury formulations tailored for every skin &amp; hair type</p>
+            <div class="section-divider" style="margin-top:20px;"></div>
+        </div>
+    </section>
+
+    <!-- Shop Grid -->
+    <section class="section" id="shopSection">
+        <div class="container">
+
+            <!-- Filters -->
+            <div class="filter-bar fade-in">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="skincare">Skincare</button>
+                <button class="filter-btn" data-filter="haircare">Haircare</button>
+                <button class="filter-btn" data-filter="selfcare">Self-care</button>
+                <button class="filter-btn" data-filter="bestseller">Bestsellers</button>
+            </div>
+
+            <!-- ═══════════════════════════════════════════
+           SKINCARE — By Skin Type
+           ═══════════════════════════════════════════ -->
+            <div class="category-section-heading fade-in">
+                <span class="cat-icon">✦</span>
+                <h2>Skincare</h2>
+                <p>Precision-crafted formulas for every skin concern</p>
+            </div>
+
+            <div class="products-grid" id="shopGrid">
+
+                <!-- SKINCARE 1 — Oily Skin -->
+                <div class="product-card fade-in" data-category="skincare bestseller">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=500&q=80"
+                            alt="Pore Perfecting Serum">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-oily">Oily Skin</span>
+                        </div>
+                        <h3 class="product-name">Pore Perfecting Serum</h3>
+                        <p class="product-desc">Niacinamide + zinc complex that refines pores, controls excess sebum,
+                            and leaves a velvety matte finish all day.</p>
+                        <p class="product-volume">30 ml · Lightweight Fluid</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$89.00</span>
+                            <button class="add-to-cart-btn" data-product="Pore Perfecting Serum" data-price="89">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKINCARE 2 — Oily Skin -->
+                <div class="product-card fade-in" data-category="skincare">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500&q=80"
+                            alt="Oil Control Clay Mask">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-oily">Oily Skin</span>
+                            <span class="product-type-tag tag-combination">Combo Skin</span>
+                        </div>
+                        <h3 class="product-name">Oil Control Clay Mask</h3>
+                        <p class="product-desc">French green clay infused with tea tree &amp; charcoal to deeply purify
+                            and mattify without stripping natural moisture.</p>
+                        <p class="product-volume">75 ml · Rinse-off Mask</p>
+                        <p class="product-rating">★★★★☆</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$52.00</span>
+                            <button class="add-to-cart-btn" data-product="Oil Control Clay Mask" data-price="52">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKINCARE 3 — Dry Skin -->
+                <div class="product-card fade-in" data-category="skincare bestseller">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1570194065650-d99fb4b38b17?w=500&q=80"
+                            alt="Golden Night Cream">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-dry">Dry Skin</span>
+                        </div>
+                        <h3 class="product-name">Golden Night Cream</h3>
+                        <p class="product-desc">24K gold-infused overnight restoration cream with shea butter, squalane
+                            &amp; royal jelly for intense hydration.</p>
+                        <p class="product-volume">50 ml · Rich Cream</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$120.00</span>
+                            <button class="add-to-cart-btn" data-product="Golden Night Cream" data-price="120">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKINCARE 4 — Dry Skin -->
+                <div class="product-card fade-in" data-category="skincare">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&q=80"
+                            alt="Hydra Barrier Oil">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-dry">Dry Skin</span>
+                            <span class="product-type-tag tag-sensitive">Sensitive</span>
+                        </div>
+                        <h3 class="product-name">Hydra Barrier Oil</h3>
+                        <p class="product-desc">Marula, rosehip &amp; jojoba oil trinity that rebuilds the moisture
+                            barrier and soothes tight, flaky complexions.</p>
+                        <p class="product-volume">30 ml · Facial Oil</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$95.00</span>
+                            <button class="add-to-cart-btn" data-product="Hydra Barrier Oil" data-price="95">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKINCARE 5 — Sensitive Skin -->
+                <div class="product-card fade-in" data-category="skincare">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Gentle</span>
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=500&q=80"
+                            alt="Calming Rose Veil">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-sensitive">Sensitive</span>
+                        </div>
+                        <h3 class="product-name">Calming Rose Veil</h3>
+                        <p class="product-desc">Damascus rose water &amp; centella asiatica in a feather-light gel cream
+                            that reduces redness and strengthens delicate skin.</p>
+                        <p class="product-volume">50 ml · Gel Cream</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$78.00</span>
+                            <button class="add-to-cart-btn" data-product="Calming Rose Veil" data-price="78">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKINCARE 6 — Sensitive -->
+                <div class="product-card fade-in" data-category="skincare">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=500&q=80"
+                            alt="SOS Rescue Balm">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-sensitive">Sensitive</span>
+                            <span class="product-type-tag tag-dry">Dry Skin</span>
+                        </div>
+                        <h3 class="product-name">SOS Rescue Balm</h3>
+                        <p class="product-desc">Ceramide-rich emergency balm with oat extract &amp; bisabolol for
+                            irritated, reactive, or post-procedure skin.</p>
+                        <p class="product-volume">40 ml · Balm</p>
+                        <p class="product-rating">★★★★☆</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$68.00</span>
+                            <button class="add-to-cart-btn" data-product="SOS Rescue Balm" data-price="68">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKINCARE 7 — Combination -->
+                <div class="product-card fade-in" data-category="skincare bestseller">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&q=80"
+                            alt="Vitamin C Elixir">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-combination">Combo Skin</span>
+                            <span class="product-type-tag tag-normal">Normal</span>
+                        </div>
+                        <h3 class="product-name">Vitamin C Elixir</h3>
+                        <p class="product-desc">15% L-ascorbic acid with ferulic acid &amp; vitamin E — brightens,
+                            protects against UV damage, and boosts collagen.</p>
+                        <p class="product-volume">30 ml · Active Serum</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$95.00</span>
+                            <button class="add-to-cart-btn" data-product="Vitamin C Elixir" data-price="95">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKINCARE 8 — Normal / All Skin -->
+                <div class="product-card fade-in" data-category="skincare bestseller">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1567721913486-6585f069b332?w=500&q=80"
+                            alt="Collagen Eye Cream">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-all-skin">All Skin Types</span>
+                        </div>
+                        <h3 class="product-name">Collagen Eye Cream</h3>
+                        <p class="product-desc">Peptide-infused eye contour cream with caffeine &amp; marine collagen to
+                            diminish dark circles, puffiness &amp; fine lines.</p>
+                        <p class="product-volume">15 ml · Eye Cream</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$78.00</span>
+                            <button class="add-to-cart-btn" data-product="Collagen Eye Cream" data-price="78">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKINCARE 9 — Normal -->
+                <div class="product-card fade-in" data-category="skincare">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1573461160327-b450ce3d8e7f?w=500&q=80"
+                            alt="Retinol Night Repair">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-normal">Normal</span>
+                            <span class="product-type-tag tag-combination">Combo Skin</span>
+                        </div>
+                        <h3 class="product-name">Retinol Night Repair</h3>
+                        <p class="product-desc">Encapsulated retinol 0.5% with bakuchiol for gentle yet powerful
+                            anti-aging — smooths texture &amp; fades dark spots.</p>
+                        <p class="product-volume">30 ml · Night Treatment</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$110.00</span>
+                            <button class="add-to-cart-btn" data-product="Retinol Night Repair" data-price="110">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKINCARE 10 — All Skin -->
+                <div class="product-card fade-in" data-category="skincare">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">New</span>
+                        <img src="https://images.unsplash.com/photo-1600428877878-1a0ff561f56d?w=500&q=80"
+                            alt="Hyaluronic Dew Drops">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Skincare</p>
+                        <div>
+                            <span class="product-type-tag tag-all-skin">All Skin Types</span>
+                        </div>
+                        <h3 class="product-name">Hyaluronic Dew Drops</h3>
+                        <p class="product-desc">Triple-weight hyaluronic acid serum that delivers 72-hour hydration,
+                            plumps fine lines, and creates a dewy glass-skin finish.</p>
+                        <p class="product-volume">30 ml · Hydrating Serum</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$72.00</span>
+                            <button class="add-to-cart-btn" data-product="Hyaluronic Dew Drops" data-price="72">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /skincare grid -->
+
+
+            <!-- ═══════════════════════════════════════════
+           HAIRCARE — By Hair Type
+           ═══════════════════════════════════════════ -->
+            <div class="category-section-heading fade-in">
+                <span class="cat-icon">◇</span>
+                <h2>Haircare</h2>
+                <p>Salon-grade luxury for every strand and texture</p>
+            </div>
+
+            <div class="products-grid" id="shopGridHair">
+
+                <!-- HAIR 1 — Curly -->
+                <div class="product-card fade-in" data-category="haircare bestseller">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=500&q=80"
+                            alt="Curl Define Elixir">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Haircare</p>
+                        <div>
+                            <span class="product-type-tag tag-curly">Curly Hair</span>
+                        </div>
+                        <h3 class="product-name">Curl Define Elixir</h3>
+                        <p class="product-desc">Argan oil &amp; flaxseed gel that defines, hydrates, and eliminates
+                            frizz while enhancing natural curl pattern and bounce.</p>
+                        <p class="product-volume">150 ml · Styling Cream</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$64.00</span>
+                            <button class="add-to-cart-btn" data-product="Curl Define Elixir" data-price="64">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HAIR 2 — Curly / Thick -->
+                <div class="product-card fade-in" data-category="haircare">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?w=500&q=80"
+                            alt="Deep Moisture Hair Mask">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Haircare</p>
+                        <div>
+                            <span class="product-type-tag tag-curly">Curly Hair</span>
+                            <span class="product-type-tag tag-thick">Thick Hair</span>
+                        </div>
+                        <h3 class="product-name">Deep Moisture Hair Mask</h3>
+                        <p class="product-desc">Coconut milk, shea butter &amp; honey intensive mask that transforms
+                            dry, coarse curls into silk within 10 minutes.</p>
+                        <p class="product-volume">200 ml · Treatment Mask</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$56.00</span>
+                            <button class="add-to-cart-btn" data-product="Deep Moisture Hair Mask" data-price="56">Add
+                                to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HAIR 3 — Straight / Fine -->
+                <div class="product-card fade-in" data-category="haircare">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">New</span>
+                        <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500&q=80"
+                            alt="Volume Lift Shampoo">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Haircare</p>
+                        <div>
+                            <span class="product-type-tag tag-straight">Straight Hair</span>
+                            <span class="product-type-tag tag-fine">Fine Hair</span>
+                        </div>
+                        <h3 class="product-name">Volume Lift Shampoo</h3>
+                        <p class="product-desc">Biotin &amp; rice protein volumizing shampoo that adds body and lift
+                            without weighing down fine, flat strands.</p>
+                        <p class="product-volume">250 ml · Sulfate-Free</p>
+                        <p class="product-rating">★★★★☆</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$42.00</span>
+                            <button class="add-to-cart-btn" data-product="Volume Lift Shampoo" data-price="42">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HAIR 4 — Damaged -->
+                <div class="product-card fade-in" data-category="haircare bestseller">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1585751119414-ef2636f8aede?w=500&q=80"
+                            alt="Bond Repair Treatment">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Haircare</p>
+                        <div>
+                            <span class="product-type-tag tag-damaged">Damaged Hair</span>
+                        </div>
+                        <h3 class="product-name">Bond Repair Treatment</h3>
+                        <p class="product-desc">Patented bond-building technology repairs heat &amp; chemical damage at
+                            the molecular level — restores elasticity &amp; shine.</p>
+                        <p class="product-volume">100 ml · Leave-In Treatment</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$88.00</span>
+                            <button class="add-to-cart-btn" data-product="Bond Repair Treatment" data-price="88">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HAIR 5 — Color Treated -->
+                <div class="product-card fade-in" data-category="haircare">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80"
+                            alt="Color Shield Serum">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Haircare</p>
+                        <div>
+                            <span class="product-type-tag tag-color-treated">Color Treated</span>
+                            <span class="product-type-tag tag-damaged">Damaged</span>
+                        </div>
+                        <h3 class="product-name">Color Shield Serum</h3>
+                        <p class="product-desc">UV-blocking oil serum with quinoa protein that locks in color vibrancy,
+                            prevents fade, and adds mirror-like gloss.</p>
+                        <p class="product-volume">50 ml · Protective Serum</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$72.00</span>
+                            <button class="add-to-cart-btn" data-product="Color Shield Serum" data-price="72">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HAIR 6 — All Hair Types -->
+                <div class="product-card fade-in" data-category="haircare">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Luxe</span>
+                        <img src="https://images.unsplash.com/photo-1597354984706-fac992d9306f?w=500&q=80"
+                            alt="Liquid Gold Hair Oil">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Haircare</p>
+                        <div>
+                            <span class="product-type-tag tag-all-hair">All Hair Types</span>
+                        </div>
+                        <h3 class="product-name">Liquid Gold Hair Oil</h3>
+                        <p class="product-desc">Argan, camellia &amp; moringa oil blend that tames flyaways, seals
+                            cuticles, and imparts a luxurious cashmere softness.</p>
+                        <p class="product-volume">100 ml · Finishing Oil</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$68.00</span>
+                            <button class="add-to-cart-btn" data-product="Liquid Gold Hair Oil" data-price="68">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HAIR 7 — Fine -->
+                <div class="product-card fade-in" data-category="haircare">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=500&q=80"
+                            alt="Scalp Revive Tonic">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Haircare</p>
+                        <div>
+                            <span class="product-type-tag tag-fine">Fine Hair</span>
+                        </div>
+                        <h3 class="product-name">Scalp Revive Tonic</h3>
+                        <p class="product-desc">Caffeine &amp; salicylic acid scalp spray that stimulates follicles,
+                            reduces buildup, and promotes thicker, fuller growth.</p>
+                        <p class="product-volume">120 ml · Scalp Spray</p>
+                        <p class="product-rating">★★★★☆</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$58.00</span>
+                            <button class="add-to-cart-btn" data-product="Scalp Revive Tonic" data-price="58">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HAIR 8 — Thick -->
+                <div class="product-card fade-in" data-category="haircare">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1519735777090-ec97162dc266?w=500&q=80"
+                            alt="Smooth Control Cream">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Haircare</p>
+                        <div>
+                            <span class="product-type-tag tag-thick">Thick Hair</span>
+                            <span class="product-type-tag tag-straight">Straight</span>
+                        </div>
+                        <h3 class="product-name">Smooth Control Cream</h3>
+                        <p class="product-desc">Anti-humidity smoothing cream with keratin &amp; silk amino acids that
+                            tames thick, unruly hair for 48-hour sleekness.</p>
+                        <p class="product-volume">150 ml · Blow-dry Cream</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$54.00</span>
+                            <button class="add-to-cart-btn" data-product="Smooth Control Cream" data-price="54">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /haircare grid -->
+
+
+            <!-- ═══════════════════════════════════════════
+           SELF-CARE RITUALS
+           ═══════════════════════════════════════════ -->
+            <div class="category-section-heading fade-in">
+                <span class="cat-icon">❋</span>
+                <h2>Self-care Rituals</h2>
+                <p>Elevate your everyday moments into luxurious ceremonies</p>
+            </div>
+
+            <div class="products-grid" id="shopGridSelfcare">
+
+                <!-- SELF 1 -->
+                <div class="product-card fade-in" data-category="selfcare bestseller">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1601049676869-702ea24cfd58?w=500&q=80"
+                            alt="Aromatic Candle Trio">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Self-care</p>
+                        <div>
+                            <span class="product-type-tag tag-all-skin">Ritual</span>
+                        </div>
+                        <h3 class="product-name">Aromatic Candle Trio</h3>
+                        <p class="product-desc">Hand-poured soy wax candles in Oud &amp; Rose, Sandalwood Vanilla, and
+                            Jasmine Noir — 45-hour burn time each.</p>
+                        <p class="product-volume">3 × 180 g · Luxury Set</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$85.00</span>
+                            <button class="add-to-cart-btn" data-product="Aromatic Candle Trio" data-price="85">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SELF 2 -->
+                <div class="product-card fade-in" data-category="selfcare">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1600428877878-1a0ff561f56d?w=500&q=80"
+                            alt="Rose Petal Bath Soak">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Self-care</p>
+                        <div>
+                            <span class="product-type-tag tag-sensitive">Calming</span>
+                        </div>
+                        <h3 class="product-name">Rose Petal Bath Soak</h3>
+                        <p class="product-desc">Himalayan pink salt, dried rose petals &amp; essential oils that
+                            transform your bath into a spa-grade hydrating ritual.</p>
+                        <p class="product-volume">400 g · Bath Salts</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$48.00</span>
+                            <button class="add-to-cart-btn" data-product="Rose Petal Bath Soak" data-price="48">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SELF 3 -->
+                <div class="product-card fade-in" data-category="selfcare bestseller">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=500&q=80"
+                            alt="Silk Body Lotion">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Self-care</p>
+                        <div>
+                            <span class="product-type-tag tag-dry">Hydrating</span>
+                        </div>
+                        <h3 class="product-name">Silk Body Lotion</h3>
+                        <p class="product-desc">Whipped body lotion with silk peptides, baobab oil &amp; white tea —
+                            melts on contact for 24-hour velvety softness.</p>
+                        <p class="product-volume">300 ml · Body Lotion</p>
+                        <p class="product-rating">★★★★★</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$58.00</span>
+                            <button class="add-to-cart-btn" data-product="Silk Body Lotion" data-price="58">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SELF 4 -->
+                <div class="product-card fade-in" data-category="selfcare">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">New</span>
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbec6d?w=500&q=80"
+                            alt="Jade Gua Sha Set">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Self-care</p>
+                        <div>
+                            <span class="product-type-tag tag-all-skin">Tool</span>
+                        </div>
+                        <h3 class="product-name">Jade Gua Sha Set</h3>
+                        <p class="product-desc">Hand-carved nephrite jade gua sha &amp; roller duo in a velvet pouch —
+                            sculpts, de-puffs, and boosts circulation.</p>
+                        <p class="product-volume">2 Pieces · Velvet Case</p>
+                        <p class="product-rating">★★★★☆</p>
+                        <div class="product-price-row">
+                            <span class="product-price">$62.00</span>
+                            <button class="add-to-cart-btn" data-product="Jade Gua Sha Set" data-price="62">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /selfcare grid -->
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo">ZOVA</div>
+                    <p>Luxury skincare rituals for the modern woman. Ethical, elegant, extraordinary.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="lucide-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="lucide-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="lucide-facebook"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="lucide-heart"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="shop.html">Shop</a>
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <div class="footer-links">
+                        <a href="#">FAQ</a>
+                        <a href="#">Shipping</a>
+                        <a href="#">Returns</a>
+                        <a href="#">Privacy Policy</a>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay in the Glow</h4>
+                    <p>Subscribe for exclusive offers and skincare tips.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ZOVA. All rights reserved. Designed with ♡</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

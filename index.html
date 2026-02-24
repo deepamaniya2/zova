@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZOVA — Premium skincare and self-care. Elevate your skin, elevate yourself with luxury serums, creams, and rituals.">
+  <title>ZOVA — Premium Skincare & Self-care</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css">
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-logo">ZOVA</div>
+    <div class="loading-bar"></div>
+  </div>
+
+  <!-- ========== FLOATING PARTICLES ========== -->
+  <div class="particles-container" id="particles"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">ZOVA</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <a href="#" class="nav-cart" id="navCart">
+            <i class="lucide-shopping-bag"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+        </li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content fade-in">
+        <span class="hero-badge">Premium Skincare</span>
+        <h1 class="hero-title">Elevate Your <span>Skin.</span><br>Elevate Yourself.</h1>
+        <p class="hero-subtitle">Discover luxury formulations crafted with rare botanicals and precious extracts. Where science meets indulgence.</p>
+        <div class="hero-buttons">
+          <a href="shop.html" class="btn btn-primary">Shop Now</a>
+          <a href="shop.html" class="btn btn-outline">Explore Collection</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div>
+        <div class="hero-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=500&q=80" alt="ZOVA Luxury Serum" class="hero-float-img">
+          <img src="https://images.unsplash.com/photo-1570194065650-d99fb4b38b17?w=500&q=80" alt="ZOVA Face Cream" class="hero-float-img">
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&q=80" alt="ZOVA Facial Oil" class="hero-float-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED PRODUCTS ========== -->
+  <section class="section featured-products" id="featured">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="label">Curated for You</p>
+        <h2>Featured Collection</h2>
+        <p>Handpicked luxuries that your skin will thank you for.</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="products-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card fade-in" data-category="skincare" data-name="Radiance Serum" data-price="89">
+          <div class="product-image-wrap">
+            <span class="product-badge">Bestseller</span>
+            <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=500&q=80" alt="Radiance Serum">
+          </div>
+          <div class="product-info">
+            <p class="product-category">Skincare</p>
+            <h3 class="product-name">Radiance Serum</h3>
+            <p class="product-rating">★★★★★</p>
+            <div class="product-price-row">
+              <span class="product-price">$89.00</span>
+              <button class="add-to-cart-btn" data-product="Radiance Serum" data-price="89">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card fade-in" data-category="skincare" data-name="Golden Night Cream" data-price="120">
+          <div class="product-image-wrap">
+            <img src="https://images.unsplash.com/photo-1570194065650-d99fb4b38b17?w=500&q=80" alt="Golden Night Cream">
+          </div>
+          <div class="product-info">
+            <p class="product-category">Skincare</p>
+            <h3 class="product-name">Golden Night Cream</h3>
+            <p class="product-rating">★★★★★</p>
+            <div class="product-price-row">
+              <span class="product-price">$120.00</span>
+              <button class="add-to-cart-btn" data-product="Golden Night Cream" data-price="120">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card fade-in" data-category="selfcare" data-name="Botanical Body Oil" data-price="75">
+          <div class="product-image-wrap">
+            <span class="product-badge">New</span>
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&q=80" alt="Botanical Body Oil">
+          </div>
+          <div class="product-info">
+            <p class="product-category">Self-care</p>
+            <h3 class="product-name">Botanical Body Oil</h3>
+            <p class="product-rating">★★★★☆</p>
+            <div class="product-price-row">
+              <span class="product-price">$75.00</span>
+              <button class="add-to-cart-btn" data-product="Botanical Body Oil" data-price="75">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card fade-in" data-category="skincare" data-name="Velvet Rose Mask" data-price="65">
+          <div class="product-image-wrap">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=500&q=80" alt="Velvet Rose Mask">
+          </div>
+          <div class="product-info">
+            <p class="product-category">Skincare</p>
+            <h3 class="product-name">Velvet Rose Mask</h3>
+            <p class="product-rating">★★★★★</p>
+            <div class="product-price-row">
+              <span class="product-price">$65.00</span>
+              <button class="add-to-cart-btn" data-product="Velvet Rose Mask" data-price="65">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT PREVIEW ========== -->
+  <section class="section about-preview" id="aboutPreview">
+    <div class="container">
+      <div class="about-preview-img slide-left">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=700&q=80" alt="About ZOVA">
+      </div>
+      <div class="about-preview-text slide-right">
+        <p class="label">Our Story</p>
+        <h2>The Art of Self-care, Redefined</h2>
+        <p>At ZOVA, we believe that skincare is not a routine — it's a ritual. Every product is a love letter to your skin, formulated with rare ingredients from around the world and designed to make every moment feel extraordinary.</p>
+        <a href="about.html" class="btn btn-outline">Discover More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="label">What They Say</p>
+        <h2>Voices of Radiance</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="testimonial-slider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <p class="testimonial-text">"ZOVA transformed my entire skincare routine. The Radiance Serum feels like liquid gold on my skin — I've never glowed like this before."</p>
+            <p class="testimonial-author">Aria Laurent</p>
+            <p class="testimonial-role">Beauty Editor</p>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-text">"I've tried luxury brands from all corners of the world, and nothing compares to ZOVA's Golden Night Cream. My skin wakes up renewed every morning."</p>
+            <p class="testimonial-author">Sofia Chen</p>
+            <p class="testimonial-role">Model & Influencer</p>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-text">"The botanical body oil is pure heaven. The scent, the texture, the way my skin feels after — ZOVA truly understands self-care."</p>
+            <p class="testimonial-author">Mia Thompson</p>
+            <p class="testimonial-role">Wellness Coach</p>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-text">"From packaging to product, every detail screams luxury. ZOVA isn't just skincare — it's an experience I gift myself every single day."</p>
+            <p class="testimonial-author">Elena Rossi</p>
+            <p class="testimonial-role">Lifestyle Blogger</p>
+          </div>
+        </div>
+        <div class="testimonial-arrows">
+          <button class="testimonial-arrow" id="prevTestimonial">&#8592;</button>
+          <button class="testimonial-arrow" id="nextTestimonial">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">ZOVA</div>
+          <p>Luxury skincare rituals for the modern woman. Ethical, elegant, extraordinary.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="lucide-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="lucide-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="lucide-facebook"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="lucide-heart"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <div class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay in the Glow</h4>
+          <p>Subscribe for exclusive offers and skincare tips.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ZOVA. All rights reserved. Designed with ♡</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
